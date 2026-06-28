@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR1h0031/krp/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書四書集義精要卷十元劉因撰原闕
+  hash: sha256:94826acab7bad4845c8bc3154d95342b0913cd9bf1e5ecd993e2075bacacbe0d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1h0031_WYG_010-1a}
+metadata:
+  title: 四書集義精要
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2016-04-12 14:00:56.914240'
+  source:
+    repository: kanripo
+    path: KR1h0031/KR1h0031_010.txt
+hash: sha256:003bba9fc0be291e983beaf1745aeab21ce0784ad913877672f31e6cbb003710

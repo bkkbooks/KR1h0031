@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR1h0031/bkk/v1/markers/21
+seq: 21
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR1h0031_WYG_021-1a01}
+  - {type: indent, offset: 0, content: 　　, id: KR1h0031_krp_021-bkkind1}
+  - {type: 'kr:newline', offset: 6, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl2}
+  - {type: 'kr:newline', offset: 6, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl3}
+  - {type: line-break, offset: 6, content: '', id: KR1h0031_WYG_021-1a02}
+  - {type: indent, offset: 6, content: 　　, id: KR1h0031_krp_021-bkkind2}
+  - {type: indent, offset: 16, content: 　　, id: KR1h0031_krp_021-bkkind3}
+  - {type: indent, offset: 17, content: 　, id: KR1h0031_krp_021-bkkind4}
+  - {type: indent, offset: 19, content: 　, id: KR1h0031_krp_021-bkkind5}
+  - {type: 'kr:newline', offset: 20, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl4}
+  - {type: 'kr:newline', offset: 20, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl5}
+  - {type: line-break, offset: 20, content: '', id: KR1h0031_WYG_021-1a03}
+  - {type: indent, offset: 20, content: 　　, id: KR1h0031_krp_021-bkkind6}
+  - {type: punctuation, offset: 20, content: (, id: KR1h0031_krp_021-bkkpn1}
+  - {type: punctuation, offset: 21, content: ), id: KR1h0031_krp_021-bkkpn2}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl6}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl7}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl8}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl9}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl10}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl11}
+  - {type: page-break, offset: 21, content: '', id: KR1h0031_WYG_021-1b}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl12}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl13}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl14}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl15}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl16}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl17}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl18}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl19}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl20}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl21}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl22}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl23}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl24}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl25}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl26}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl27}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl28}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl29}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl30}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl31}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl32}
+  - {type: 'kr:newline', offset: 21, content: '
+
+      ', id: KR1h0031_krp_021-bkkkrnewl33}
+  back: []
+hash: sha256:448e459ad91de47557936f3bcc70dceced2e5e4a49fd73cf607da8fb2e347ab9
