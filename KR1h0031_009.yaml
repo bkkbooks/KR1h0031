@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書四書集義精要巻九元劉因撰原闕
-  hash: sha256:143b2d178756022813fde7875dfce35352f4da7662ba2c3112ba9e39d45c17a3
+  text: 欽定四庫全書四書集義精要卷九元劉因撰原闕
+  hash: sha256:c33c7294a048499f61cad308e5edd4b99c5cca68e090e72bd5231414199bccae
   markers:
   - {type: page-break, offset: 0, content: '', id: KR1h0031_WYG_009-1a}
 metadata:
@@ -17,4 +17,4 @@ metadata:
   source:
     repository: kanripo
     path: KR1h0031/KR1h0031_009.txt
-hash: sha256:9c2a22f9b0454f6706166e771bfb233d5049f16abc85469fcb7c44adca1b3382
+hash: sha256:48a0dbe662498934ec771da747637a66fd6a498b03fedad1d0ef28a0503f815a
